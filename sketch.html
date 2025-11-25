@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>sketch — My Moving Self-Portrait</title>
+  <style>
+    html,body { height:100%; margin:0; background:#0f1215; color:#ddd; font-family:system-ui, -apple-system, sans-serif; }
+    .wrap { display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; }
+    .note { margin:12px 0 0; font-size:14px; opacity:0.85 }
+    canvas { border-radius:8px; box-shadow:0 10px 30px rgba(0,0,0,0.6); }
+    a { color:#9bd; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="sketch-container">
+      <!-- p5 will insert the canvas here -->
+    </div>
+    <div class="note">If controls are needed, open <a href="index.html">index.html</a>. If the sketch doesn't appear, run a local server (see README).</div>
+  </div>
+
+  <!-- p5.js from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+  <!-- sketch file (must be in same folder) -->
+  <script src="./sketch.js"></script>
+</body>
+</html>

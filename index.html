@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Moving Self-Portrait (p5)</title>
+  <style>
+    html,body { height:100%; margin:0; }
+    body { display:flex; align-items:center; justify-content:center; background:#0f1215; }
+    /* center the canvas in the window */
+    canvas { border-radius:8px; box-shadow:0 10px 30px rgba(0,0,0,0.6); }
+    #controls {
+      position:fixed;
+      left:18px;
+      top:18px;
+      background:rgba(255,255,255,0.06);
+      color:#fff;
+      padding:10px 12px;
+      border-radius:8px;
+      font-family:system-ui, -apple-system, sans-serif;
+      font-size:13px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    }
+    #controls button, #controls input { margin-left:8px; }
+  </style>
+</head>
+<body>
+  <div id="controls" aria-label="Sketch controls">
+    <strong>Controls</strong>
+    <button id="toggleBtn" onclick="togglePause()">Pause</button>
+    <label style="margin-left:8px">Speed</label>
+    <input id="speedRange" type="range" min="0" max="3" step="0.1" value="1" onchange="setSpeed(this.value)">
+    <span id="speedVal">1.0×</span>
+  </div>
+  <!-- p5.js from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+  <!-- your sketch -->
+  <script src="./sketch.js"></script>
+</body>
+</html>
